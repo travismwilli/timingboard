@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Sign Up: F1 Fantasy Beta</title>
+        <link rel="stylesheet" href="css/style.css"> 
+    </head>
+    <body>
+
+        <div class="login-card">
+            <form>
+                <h1>SIGN UP</h1>
+
+                <input type="email" placeholder="Email" required>
+
+                <br>
+
+                <input type="text" placeholder="Username (Shows in Leaderboard)" required>
+
+                <br>
+           
+                <input type="password" id="password1" placeholder="Password" required>
+        
+                <br>
+
+                <input type="password" id="password2" placeholder="Type Password Again" required>
+
+                <br>
+
+                <div class="passwordtoggle">
+                    <label>
+                        <input type="checkbox" onclick="togglePassword()">
+                        Show Password
+                    </label>
+                </div>
+
+                <div class="signupbutton">
+                    <button type="submit">Sign Up</button>
+                </div>
+                
+            </form>
+        </div>
+
+        <script src="javascript/script.js"></script>
+
+    </body>
+
+</html>
